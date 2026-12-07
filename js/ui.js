@@ -176,7 +176,9 @@
     try {
       const r = eng.convert({ d: Q.d, fu: Q.fu, fq: Q.fq, fe: Q.fe, fr: Q.fr, fp: Q.fp, fl: Q.fl, tu: Q.tu, tr: Q.tr, tp: Q.tp, tl: Q.tl, tm: Q.tm });
       if (typeof r === 'string') {
-        $('out').innerHTML = `<p class="single"><span class="q">${r}</span> <span class="u">${esc(unitText(D.units[Q.tu]))}</span></p>`;
+        // with a power (prefix) chosen, the bare unit name would be wrong; like conv.rb, give the number alone
+        const unit = Q.tp ? '' : ` <span class="u">${esc(unitText(D.units[Q.tu]))}</span>`;
+        $('out').innerHTML = `<p class="single"><span class="q">${r}</span>${unit}</p>`;
       } else {
         $('out').innerHTML = '<div class="wrap"><table class="res"><thead><tr><th>#</th><th>quantity</th><th>unit or constant</th></tr></thead><tbody>' +
           r.map((x) => `<tr><td class="n">${x.n}</td><td class="q">${x.text}</td><td>${esc(unitText(D.units[x.unit]))}</td></tr>`).join('') +
