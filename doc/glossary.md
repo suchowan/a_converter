@@ -36,7 +36,7 @@ SI equivalents are taken from `harmonic.pdf`.
   instead of reusing SI letters with another meaning.  
   (2) *Composition:* a symbol is built from modifiers placed before the unit, in the
   same order as the English name, so its meaning can be read off the symbol
-  (e.g. "6; di-cosmic nic" is written 6;<font color='royalblue'><sub>2+</sub>n</font>, see [§11](#11-power-prefixes)).
+  (e.g. "6; di-cosmic nic" is written 6;<font color='royalblue'><sub>2+</sub>n</font>, see [§11](#11-power-prefixes)).  
   Once these two rules are known, the symbols in the [*Eight Quartets diagram*](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf) can be parsed rather than memorized.
 - **Names are conveniences, not boundaries** — a table entry with a special name 
   (e.g. <font color='royalblue'><sub>±</sub>N</font>) marks a combination the system found useful enough to name.  
