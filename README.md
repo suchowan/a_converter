@@ -39,7 +39,7 @@ the current structure, design principles, and notation of the Universal Unit Sys
 and the Harmonic System.
 
 - **[Main document: revised.pdf](doc/revised.pdf)** — Comprehensive and up-to-date description of the system
-- **[Conceptual map: Eight_Quartets.pdf](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf)** — Interactive map with active links to [doc/glossary.md](doc/glossary.md)
+- **[Conceptual map: Eight_Quartets.pdf](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf)** — Interactive map with active links to [doc/glossary.md](doc/glossary.md) (unfamiliar symbols? see [why they look unfamiliar](doc/glossary.md#how-to-read-this-glossary))
 - **[Design principle: When Should a Quantity Have Its Own Dimension?](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md)** — The criterion behind the system's dimensions and named constants, stated without presupposing the system ([Table 1](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#66-where-the-factors-sit) gives the overview)
 
 For an intuitive overview, see:

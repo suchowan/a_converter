@@ -29,6 +29,15 @@ SI equivalents are taken from `harmonic.pdf`.
   unaffected by CODATA adjustments.
 - **Quartet structure** — the system organizes units into universal,
   Earth local, and alias quartets ([*Eight Quartets diagram*](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf)). See also [Three‑Dimensional Arrangement of the Quartets](https://suchowan.seesaa.net/article/202601article_23_1.html).
+- **Why the symbols look unfamiliar** — for two reasons, both of them deliberate.  
+  (1) *Coexistence:* UUS symbols must stay distinguishable from SI symbols when both
+  appear in the same formula, table or database, so they carry their own markers
+  (<font color='royalblue'><sub>±</sub></font> for the Harmonic System, <font color='royalblue'><sub>♮</sub></font> for natural units, e.g. <font color='royalblue'><sub>♮</sub>mol</font>, <font color='royalblue'><sub>♮</sub>Ω</font>)
+  instead of reusing SI letters with another meaning.  
+  (2) *Composition:* a symbol is built from modifiers placed before the unit, in the
+  same order as the English name, so its meaning can be read off the symbol
+  (e.g. "6; di-cosmic nic" is written 6;<font color='royalblue'><sub>2+</sub>n</font>, see [§11](#11-power-prefixes)).
+  Once these two rules are known, the symbols in the [*Eight Quartets diagram*](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf) can be parsed rather than memorized.
 - **Names are conveniences, not boundaries** — a table entry with a special name 
   (e.g. <font color='royalblue'><sub>±</sub>N</font>) marks a combination the system found useful enough to name.  
   Any other combination of base/derived units remains valid (especially [§3](#3-derived-units--geometrical), e.g. <font color='royalblue'>rad/<sub>±</sub>n</font>); 
