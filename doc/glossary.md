@@ -42,6 +42,7 @@ See also [The Semantic Network](AI_Oriented_Documents/On_Naming_Conventions.md#7
 - [README.md](../README.md) — a concise introduction to UUS / the Harmonic System for first-time readers.
 - [doc/README.md](README.md) — a summary of `revised.pdf`, told as a human-readable story with abundant diagrams.
 - [doc/Discussion on the UUS and the Harmonic System](Discussion_on_the_UUS_and_the_Harmonic_System.md) — a discursive overview of the system's design principles, structure, historical development, and relationship to SI, TGM, and Planck units.
+- [When Should a Quantity Have Its Own Dimension?](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md) — the design principle behind the system's choices: which kinds of quantity receive a dimension, which reference is elected as unit, and which candidates remain as named constants. [Table 1 (§6.6)](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#66-where-the-factors-sit) gives the overview. Also as [PDF](https://github.com/suchowan/dimension_criterion/blob/main/manuscript.pdf) ([DOI](https://doi.org/10.5281/zenodo.22991635)).
 - Blog — English posts (those paired with a Japanese version): [suchowan.seesaa.net](https://suchowan.seesaa.net/search?keyword=%3EJapanese%3C) — design rationale and topical essays.
 
 ---
@@ -56,6 +57,8 @@ See also [The Semantic Network](AI_Oriented_Documents/On_Naming_Conventions.md#7
 | <font color='royalblue'>neper</font> | [neper](https://suchowan.github.io/a_converter/js/index.html?c=fu&m=100f0&d=59&tu=1&tr=10&tm=off&tp=0&tl=0&fu=2&fr=12&fm=off&fp=0&fl=0&fq=1.0000000&fe=0&c=Convert) | information and logarithmic quantity | logarithm of Napier's constant | not part of SI | See the note for rad above.<br/>In the context of particle decay:<br/>- mean lifetime = physical time / neper<br/>- half-life = physical time / [bit](#7-supplementary-constants)<br/>These are two expressions of a **single** concept: the slowness of decay.| [neper](https://en.wikipedia.org/wiki/Neper) |
 | <font color='royalblue'><sub>♮</sub>mol</font> | [natural mol](https://suchowan.github.io/a_converter/js/index.html?m=100c0&d=0&fq=1.0000000&frq=12&fe=0&fu=4&tu=1&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert) | count (amount of substance and events) | reciprocal Avogadro constant (<font color='royalblue'>*N*<sub>A</sub>⁻¹</font>) | mol / 6.02214076×10<sup>23</sup> (exact) | When combined with `mol`, `♮` ≡ `3-`; substance must be specified.<br/>As a pure count of entities, it **also** measures events: e.g. activity (SI becquerel:[Bq](https://suchowan.github.io/a_converter/js/index.html?m=100e0&d=0&fq=1.0000&frq=12&fe=0&fu=0&tu=1&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)) corresponds to <font color='royalblue'><sub>♮</sub>mol/<sub>±</sub>n</font> (decays per nic). | [Avogadro constant](https://en.wikipedia.org/wiki/Avogadro_constant) ⁻¹ |
 | <font color='royalblue'><sub>♮</sub>Ω</font> (<font color='royalblue'>Z<sub>P</sub></font>) | [nohm](https://suchowan.github.io/a_converter/js/index.html?m=100b0&d=10&fq=1.0000000&frq=12&fe=0&fu=0&tu=1&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert) | impedance | natural unit of impedance | 29.9792458 Ω (measured in SI as *α*) | vacuum impedance; <font color='royalblue'>*αℏ*/*e*<sup>2</sup></font> | [Fine-structure constant](https://en.wikipedia.org/wiki/Fine-structure_constant)(*α*), [Impedance of free space](https://en.wikipedia.org/wiki/Impedance_of_free_space) × [`rad²`](#5-derived-units--electromagnetic) |
+
+*Design principle:* why these are natural units — and why rad and neper are elected while Ω₁ and log 2 remain as constants — see [§3 (natural mol)](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#3-a-case-of-uniqueness-amount-of-substance), [§4.1 (rad)](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#41-two-candidates-two-structures), [§5 (neper)](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#5-a-third-test-case-logarithmic-quantities) and [§6.5 (nohm)](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#65-a-symmetric-arrangement-of-electromagnetic-quantities) of the dimension criterion paper.
 
 ## 2. Base Units (not natural)
 
@@ -125,6 +128,9 @@ How the electromagnetic quantities relate through ×impedance
 <font color='royalblue'><sub>±</sub>E</font>,
 <font color='royalblue'><sub>±</sub>T</font> occupy four center nodes of this lattice;
 every other quantity follows by these operations. 
+
+*Design principle:* the symmetric arrangement, and the impedance and the field-strength ratio as quantities differing by the dimension of solid angle, are discussed in [§6.5](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#65-a-symmetric-arrangement-of-electromagnetic-quantities) of the dimension criterion paper.
+
 When context makes the Harmonic System clear, `±` need not be pronounced.
 
 The following units do not have special names, 
@@ -152,6 +158,8 @@ In the Harmonic System, the values of the Bohr radius (*a*<sub>B</sub>), the cha
 - *e* = (*α*<font color='royalblue'>*ℏ*/<sub>♮</sub>Ω</font>)<sup>1/2</sup> (factor ≈ 12.<sup>-1</sup>) ≈ <font color='royalblue'>1;<sub>2-</sub>C</font>
 - *m*<sub>e</sub> = 4π<font color='royalblue'>*R*<sub>∞</sub>*ℏ*</font> / *α*<sup>2</sup><font color='royalblue'>Ω<sub>1</sub>*c*<sub>0</sub></font> (factor ≈ 12.<sup>-5</sup>) ≈ <font color='royalblue'>1;‴<sub>3-</sub>l</font>
 
+*Design principle:* why <font color='royalblue'><sub>♮</sub>Ω</font> rather than *e* is taken as the unit — a choice of where √*α* is recorded — see [§6.5](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#65-a-symmetric-arrangement-of-electromagnetic-quantities) of the dimension criterion paper.
+
 ## 7. Supplementary Constants
 
 <p align="center"><em>Universal Category</em></p>
@@ -164,6 +172,8 @@ In the Harmonic System, the values of the Bohr radius (*a*<sub>B</sub>), the cha
 | <font color='royalblue'>℧<sub>k</sub></font> (<font color='royalblue'>f<sub>k</sub></font>) | figure | — | logarithm of an integer<br/><font color='royalblue'>℧<sub>k</sub></font> = log (2<sup>k</sup>) = k · log 2;<br/><font color='royalblue'>℧₁</font>=[bit](https://suchowan.github.io/a_converter/js/index.html?m=100f0&d=59&fq=1.0000000&frq=10&fe=0&fu=4&tu=3&fp=0&tp=0&fm=off&tm=off&fr=10&tr=10&fl=0&tl=0&c=Convert) ≈ 3 dB, <font color='royalblue'>℧<sub>4</sub></font>=nibble, <font color='royalblue'>℧<sub>8</sub></font>=byte,<br/><font color='royalblue'>℧<sub>z</sub></font>=[figure](https://suchowan.github.io/a_converter/js/index.html?m=100f0&d=59&fq=1.0000000&frq=12&fe=0&fu=0&tu=1&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert) (z = log12./log 2).<br/>Alias `f` where <font color='royalblue'>℧</font> unavailable | — |
 
 ℧ (without subscript) denotes ℧<sub>1</sub> = log 2 (bit) — the working unit elected for the baseless logarithm ([univunit-e.pdf](dozenal_com/univunit-e.pdf) App. A.2), the suffix '1' being the omitted default, as is customary elsewhere in this notation. Since ℧<sub>k</sub> = k · log 2 is linear in k, subscripts compose algebraically with the exponent of 2: e.g. the base-3 digit is ℧<sub>z-2</sub> (z = log 12./log 2, as above), because subscript arithmetic and the arithmetic of the baseless logarithm's exponent coincide.
+
+*Design principle:* Ω₁, Ω₂ and ℧₁ (bit) are the candidates displaced when rad, sr and the neper are elected — the (C2b) verdict; see [§4.1](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#41-two-candidates-two-structures), [§4.4](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#44-the-solid-angle) and [§5](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#5-a-third-test-case-logarithmic-quantities) of the dimension criterion paper.
 
 See also the physical, material, and astronomical constants in [tables.pdf](tables.pdf).
 
@@ -272,6 +282,8 @@ The following diagram summarizes the duodecimal myriad naming system used for pu
 
 The Earth-local constants *m*<sub>E</sub>, *s*<sub>E</sub>, *g*<sub>E</sub> and *T*<sub>E</sub> form a quartet of bridging constants: each relates a locally salient quantity to a universal kind — length per Earth angle, physical time per calendar angle, Earth weight per mass, and everyday temperature against thermodynamic temperature. Together they record the local conditions of the Earth as the place where everyday measurement is done: its size, its rotation, its gravity and its climate.
 
+*Design principle:* bridging constants as a category of their own — see [§6.1](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#61-per-angle-quantities-the-bridging-constants) and [§7.2](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#72-the-earth-local-extension-and-the-calendar-units) of the dimension criterion paper.
+
 <p align="center"><em>Earth Local Category</em></p>
 
 | Symbol | Name | Definition |
@@ -291,6 +303,8 @@ The gravitational radius of the Earth, <font color='royalblue'>*r*<sub>E</sub></
 The symmetrical equation [Eq.α](../README.md#origin-selection-eq%CE%B1--calendar-symmetric-approximation) (year / half-day ≈ 3⁺⁶ + 3⁺¹×2⁻¹ − 2⁻⁶) 
 yields the GCD and LCM of the year and the half-day as nodus and hexon respectively.  
 The Earth-Local Calendar Time System is built from these units.
+
+*Design principle:* calendrical time as a plane angle, separated from physical time through *s*<sub>E</sub> — see [§6.4](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#64-calendrical-and-physical-time) of the dimension criterion paper.
 
 | Symbol | Name | Definition | Notes | Figure |
 |--------|------|------------|-------|--------|

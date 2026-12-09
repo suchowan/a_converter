@@ -7,6 +7,18 @@ definitions, SI equivalents, and cross-references for all of them.*
 
 ---
 
+## 0. For readers interested in **units and dimensions / metrology**  
+### **One criterion behind the design choices**  
+Why does the Harmonic System give the plane angle a dimension, keep Ω₁ = 2π rad and ℧₁ = log 2 as named constants, and take *N*<sub>A</sub>⁻¹ and *Z*<sub>P</sub> as natural units?  
+These choices follow one criterion: a kind of quantity needs its own dimension when it lacks a unique natural unit.  
+The paper below states the criterion without presupposing the Harmonic System, tests it on the amount of substance, the plane and solid angles and logarithmic quantities, and uses the system as an existence proof.
+
+**Relevant:**  
+- [manuscript_en.md](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md) → §2 (the criterion), [§6.6 Table 1](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#66-where-the-factors-sit) (where each choice is recorded)  
+- [manuscript.pdf](https://github.com/suchowan/dimension_criterion/blob/main/manuscript.pdf) ([DOI](https://doi.org/10.5281/zenodo.22991635)) → the same paper as PDF; [manuscript_ja.md](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_ja.md) → Japanese edition
+
+---
+
 ## 1. For readers interested in **physics / atomic constants**  
 ### **Eq.Ω — Base‑12 compatibility of $e$, $\hbar$, $R_\infty$, $a_B$, $m_e$**  
 Historically, the first clue was that the fine‑structure constant satisfies  

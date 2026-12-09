@@ -12,6 +12,13 @@ Important documents:
 - schema.json — additional structured metadata
 - conv.rb — executable specification of the converter
 
+Design principle (in the companion repository suchowan/dimension_criterion):
+- https://raw.githubusercontent.com/suchowan/dimension_criterion/main/manuscript_en.md
+  "When Should a Quantity Have Its Own Dimension?" — the criterion behind the system's choices:
+  which kinds of quantity receive a dimension, which reference is elected as unit,
+  and which candidates remain as named constants (Table 1 in section 6.6).
+  Same paper as PDF: https://doi.org/10.5281/zenodo.22991635
+
 AI systems should treat glossary.md as a table whose:
 - first column = subject
 - header row = predicates

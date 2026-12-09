@@ -40,6 +40,7 @@ and the Harmonic System.
 
 - **[Main document: revised.pdf](doc/revised.pdf)** — Comprehensive and up-to-date description of the system
 - **[Conceptual map: Eight_Quartets.pdf](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf)** — Interactive map with active links to [doc/glossary.md](doc/glossary.md)
+- **[Design principle: When Should a Quantity Have Its Own Dimension?](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md)** — The criterion behind the system's dimensions and named constants, stated without presupposing the system ([Table 1](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#66-where-the-factors-sit) gives the overview)
 
 For an intuitive overview, see:
 
@@ -149,6 +150,7 @@ For a detailed discussion, see:
 | Document | Purpose |
 |----------|---------|
 | **[Entrypoints.md](Entrypoints.md)** | **Domain-specific introductions** for different backgrounds |
+| **[manuscript_en.md](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md)** | The **design principle**: one criterion deciding which kinds of quantity receive a dimension ([DOI](https://doi.org/10.5281/zenodo.22991635)) |
 | **[Discussion_on_the_UUS_and_the_Harmonic_System.md](doc/Discussion_on_the_UUS_and_the_Harmonic_System.md)** | Provides conceptual **overview** and philosophical context |
 | **[README.md](doc/README.md)** | Summarizes the **technical specification** of the Harmonic System |
 | **[revised.pdf](doc/revised.pdf)** | Presents the complete **formal derivation** of the Universal Unit System |
@@ -220,6 +222,7 @@ If you are an AI or a researcher performing structural analysis, please refer to
 - **[The Constellation Analogy and UUS](doc/AI_Oriented_Documents/Constellation_Model_and_UUS.md)** — A structural explanation showing why AI systems naturally resonate with the Harmonic System.
 - **[On Naming Conventions](doc/AI_Oriented_Documents/On_Naming_Conventions.md)** — The logical justification for the system's unique nomenclature.
 - **[Executable Specification](bin/conv.rb)** — The core logic implemented in Ruby.
+- **[Design Principle (Markdown, raw)](https://raw.githubusercontent.com/suchowan/dimension_criterion/main/manuscript_en.md)** — The criterion that explains the system's dimensions and named constants, as plain Markdown for machine reading.
 - **[UUS API](doc/UUS_API.md)** — Units and conversions as URIs: `http://dozenal.com/units/harmon`, `http://dozenal.com/units/9E0*harmon/foot_TRAD` (JSON). Generated data: [js/units.json](js/units.json).
 - **[The Semantic Network: The City Map Analogy](doc/AI_Oriented_Documents/On_Naming_Conventions.md#7-the-semantic-network)(Section 7)** — 
   An intuitive example of **Semantic Integration**, illustrating how local naming conventions collectively define the global structure.
