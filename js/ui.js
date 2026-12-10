@@ -176,8 +176,9 @@
     try {
       const r = eng.convert({ d: Q.d, fu: Q.fu, fq: Q.fq, fe: Q.fe, fr: Q.fr, fp: Q.fp, fl: Q.fl, tu: Q.tu, tr: Q.tr, tp: Q.tp, tl: Q.tl, tm: Q.tm });
       if (typeof r === 'string') {
-        // with a power (prefix) chosen, the bare unit name would be wrong; like conv.rb, give the number alone
-        const unit = Q.tp ? '' : ` <span class="u">${esc(unitText(D.units[Q.tu]))}</span>`;
+        // with a power (prefix) or a logarithmic type chosen, the bare unit name would be wrong
+        // (the number is not a multiple of the unit); like conv.rb, give the number alone
+        const unit = Q.tp || Q.tl ? '' : ` <span class="u">${esc(unitText(D.units[Q.tu]))}</span>`;
         $('out').innerHTML = `<p class="single"><span class="q">${r}</span>${unit}</p>`;
       } else {
         $('out').innerHTML = '<div class="wrap"><table class="res"><thead><tr><th>#</th><th>quantity</th><th>unit or constant</th></tr></thead><tbody>' +
