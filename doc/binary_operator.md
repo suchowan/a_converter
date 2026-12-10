@@ -34,6 +34,9 @@ does not admit.
 
 **Rule 1 — Omitted interval.** If the left operand is omitted, one unit of the
 base point's own unit is taken as the interval.
+On a scale whose reading is customarily a logarithm, the base point is a
+logarithm and has no unit of its own; there the omitted interval is ℧<sub>1</sub> =
+log 2, the bit (see [The interval is a pure logarithm](#the-interval-is-a-pure-logarithm)).
 
 **Rule 2 — Dimensional adjustment.** If the two operands differ in dimension,
 an implicit operation is applied to the base point to bring it into the
@@ -72,6 +75,14 @@ The units that can stand on the left are logarithms and nothing more:
 | neper | log e |
 | bel | log 10 (deci log 10 = decibel) |
 | bit | log 2 |
+
+In the Harmonic System they are written ℧<sub>k</sub> = k · log 2
+([glossary §7](glossary.md#7-supplementary-constants)): ℧<sub>1</sub> is the bit, the
+interval taken when the left operand is omitted (Rule 1), and ℧<sub>z</sub> = log 12
+(z = log 12/log 2) is one duodecimal digit. Since ℧<sub>k</sub> is linear in k, a
+negative subscript counts the graduations downward: the counterpart of pH is
+℧<sub>−z</sub>°<sub>±</sub>mol<sub>H⁺</sub>/<sub>±</sub>c, whose left operand cannot
+be omitted.
 
 They carry no reference to any physical kind of quantity. Conversions among
 them are ratios of logarithms only:
