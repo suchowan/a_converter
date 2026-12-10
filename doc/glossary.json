@@ -31,7 +31,7 @@
       "@type": "DefinedTerm",
       "termCode": "§4",
       "name": "Derived Units — Dynamical",
-      "description": "±l (mass), ±W (power), ±N (force), ±P (pressure)",
+      "description": "±l (mass), ±W (power), ±N (force), ±P (pressure); photometric (±W̅, effective Watt) and radiological (±J̅, effective Joule) units with SI equivalents",
       "url": "https://github.com/suchowan/a_converter/blob/master/doc/glossary.md#4-derived-units--dynamical"
     },
     {
