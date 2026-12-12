@@ -36,11 +36,11 @@ See: **[Relations in Electromagnetism (PDF)](relations.pdf)**
 
 What ${}_{\natural}\Omega(Z_P)$ does for the electromagnetic field, the **Planck force** $F_P = c_0^4/G$ does for the gravitational field (revised.pdf, note 41). With $F_P$, Einstein's field equation reads
 
-$$\frac{T_{ik}}{F_P} = \frac{1}{2\Omega_2}\left(R_{ik} - \frac{1}{2}R\,g_{ik} + \Lambda g_{ik}\right)$$
+$$\frac{T_{ik}}{F_P} = \frac{1}{2\Omega_2}\left(R_{ik} - \frac{1}{2}R g_{ik} + \Lambda g_{ik}\right)$$
 
-The familiar coefficient $8\pi G/c_0^4$ is thereby resolved into the geometric operator $2\Omega_2\ (= 8\pi)$ — the same $\Omega_2$ as in electromagnetism — and the constant $F_P$. In the same way, the mass $m$ of a celestial body becomes a length, its gravitational radius $r_m = G m / c_0^2 = m c_0^2 / F_P$, and the gravitational acceleration $g = c_0^2\, r_m / r^2$ no longer carries the mass dimension (revised.pdf, Eqs. (6)–(9)).
+The familiar coefficient $8\pi G/c_0^4$ is thereby resolved into the geometric operator $2\Omega_2\ (= 8\pi)$ — the same $\Omega_2$ as in electromagnetism — and the constant $F_P$. In the same way, the mass $m$ of a celestial body becomes a length, its gravitational radius $r_m = G m / c_0^2 = m c_0^2 / F_P$, and the gravitational acceleration $g = c_0^2 r_m / r^2$ no longer carries the mass dimension (revised.pdf, Eqs. (6)–(9)). Thus ${}_{\natural}\Omega$, $e$, $\theta_W$ and $F_P$ are the constants of the four fundamental forces.
 
-Thus ${}_{\natural}\Omega$, $e$, $\theta_W$ and $F_P$ are the constants of the four fundamental forces. In the [Eight Quartets](Eight_Quartets.pdf) they form a 2×2 "force plate" whose upper edge $[{}_{\natural}\Omega, e]$ is shared with the rectangular solid of the Harmonic System; because the equations above are geometrical, with no mass dimension, $F_P$ lies on the surface of the solid rather than inside it (see the [glossary](glossary.md#fundamental-forces)).
+In the [Eight Quartets](Eight_Quartets.pdf) they form a 2×2 "force plate" whose upper edge $[{}_{\natural}\Omega, e]$ is shared with the rectangular solid of the Harmonic System; because the equations above are geometrical, with no mass dimension, $F_P$ lies on the surface of the solid rather than inside it (see the [glossary](glossary.md#fundamental-forces)).
 
 ---
 
