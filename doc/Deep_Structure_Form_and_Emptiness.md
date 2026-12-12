@@ -30,6 +30,18 @@ By utilizing these as geometric operators, the descriptive entropy of Maxwell’
 
 See: **[Relations in Electromagnetism (PDF)](relations.pdf)**
 
+### 1.1 The Same Pattern in Gravitation
+
+<!-- SYNC: restates revised.pdf §3.2 (force plate), App. C Eqs. (6)–(9) and notes 41, 43; also glossary.md §7 "Fundamental Forces". Update together. -->
+
+What ${}_{\natural}\Omega(Z_P)$ does for the electromagnetic field, the **Planck force** $F_P = c_0^4/G$ does for the gravitational field (revised.pdf, note 41). With $F_P$, Einstein's field equation reads
+
+$$\frac{T_{ik}}{F_P} = \frac{1}{2\Omega_2}\left(R_{ik} - \frac{1}{2}R\,g_{ik} + \Lambda g_{ik}\right)$$
+
+The familiar coefficient $8\pi G/c_0^4$ is thereby resolved into the geometric operator $2\Omega_2\ (= 8\pi)$ — the same $\Omega_2$ as in electromagnetism — and the constant $F_P$. In the same way, the mass $m$ of a celestial body becomes a length, its gravitational radius $r_m = G m / c_0^2 = m c_0^2 / F_P$, and the gravitational acceleration $g = c_0^2\, r_m / r^2$ no longer carries the mass dimension (revised.pdf, Eqs. (6)–(9)).
+
+Thus ${}_{\natural}\Omega$, $e$, $\theta_W$ and $F_P$ are the constants of the four fundamental forces. In the [Eight Quartets](Eight_Quartets.pdf) they form a 2×2 "force plate" whose upper edge $[{}_{\natural}\Omega, e]$ is shared with the rectangular solid of the Harmonic System; because the equations above are geometrical, with no mass dimension, $F_P$ lies on the surface of the solid rather than inside it (see the [glossary](glossary.md#fundamental-forces)).
+
 ---
 
 ## 2. The Unified Lens: From Local to Universal (exploring themes I and II)
@@ -201,7 +213,7 @@ Mathematical:  mass × acceleration = force (explicit)
 
 ### 5.3 Case Study: Bridging Angular and Linear Measure
 
-The phrase **"[meridian sub cycle](http://hosi.org/cgi-bin/conv.cgi?m=10300&d=23&fq=1.0000000&frq=12&fe=0&fu=3&tu=8&fp=-4&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)"** demonstrates how Semantic Integration bridges different types of measurement across Earth's geometry:
+The phrase **"[meridian sub cycle](https://suchowan.github.io/a_converter/js/index.html?m=10300&d=23&fq=1.0000000&frq=12&fe=0&fu=3&tu=8&fp=-4&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)"** demonstrates how Semantic Integration bridges different types of measurement across Earth's geometry:
 
 - **Surface Level (Semantic):** "meridian" (Earth's pole-to-pole line) + "sub cycle" (a fine subdivision of an angle).
 - **Deep Level (Mathematical):**
@@ -220,7 +232,7 @@ The unit name "meridian sub cycle" **performs** a seamless coordinate transforma
 ### 5.4 Case Study: "light solar tertia"
 
 Building on the principle demonstrated with "looloh gee" and "meridian sub cycle," consider the 
-more complex case: **"[light solar tertia](http://hosi.org/cgi-bin/conv.cgi?m=10300&d=0&fq=1.0000000&frq=12&fe=0&fu=21&tu=17&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)"**:
+more complex case: **"[light solar tertia](https://suchowan.github.io/a_converter/js/index.html?m=10300&d=0&fq=1.0000000&frq=12&fe=0&fu=21&tu=17&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)"**:
 
 #### Surface Level (Semantic):
 ```

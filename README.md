@@ -247,5 +247,11 @@ rather than maintaining a separate Change_log.md.)
 Add Eight Quartets emblem to README and link recent changes
 (ref: https://suchowan.seesaa.net/article/202601article_23_1.html)
 
+### Restated passages (`SYNC` markers)
+
+Some passages in the Markdown documents restate content of [revised.pdf](doc/revised.pdf), [condensed.xlsx](doc/condensed.xlsx) or conv.rb, so that each document can be read on its own.
+Each such passage carries an HTML comment `<!-- SYNC: … -->` in its source, naming what it restates and where else the same content is restated.
+When revising either side, search for the markers (`grep -rn "SYNC:" doc`) and update the counterparts together.
+
 ## Notes
 
