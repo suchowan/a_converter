@@ -13,6 +13,12 @@
 
 This repository presents the **Universal Unit System (UUS)** and its specific realization, the **Harmonic System**, along with **a_converter** — tools for exploring a unit framework where physical constants and astronomical cycles align with unusually low structural entropy.
 
+**At a glance** — familiar numbers in the Harmonic System (numbers ending in `;` are dozenal; [more](#cognitive-and-practical-affinity)):
+
+- **Time:** 1 hour = 60; tertias, just as 1 hour = 60 minutes
+- **Length:** 9 harmons ≈ 8 feet
+- **Temperature:** 0;°H ≈ −100 °F, 64;°H ≈ 64 °F (room temperature), 100;°H ≈ 100 °C
+
 The Harmonic System is defined by **two independent choices**:
 
 - **Origin Selection (Eq.α)** — Calendar Symmetric Approximation  
@@ -82,6 +88,17 @@ Just as the Metric system was originally built upon the Earth and water, the Har
 
 These alignments suggest that the Earth occupies a "harmonic" position within the Base-12 scaling of the cosmos, making the system highly practical for terrestrial life.
 This practicality is not the result of externally imposed conventions. Once an origin (Eq.α) and a base (Eq.Ω) are chosen, the unit scales, naming, and structural relationships arise naturally from within the system, and its cognitive and practical affinity emerges[^2] as a consequence of this internal coherence.
+
+### 4. Familiar Temperatures
+The temperature scale *degree H* (°H) can be pictured with three reference points:
+- **[0;°H ≈ −100 °F](https://suchowan.github.io/a_converter/js/index.html?m=10090&d=0&fq=0.0000000&frq=12&fe=0&fu=0&tu=2&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)** (more exactly −101.85 °F)
+- **[64;°H ≈ 64 °F](https://suchowan.github.io/a_converter/js/index.html?m=10090&d=0&fq=64.000000&frq=12&fe=0&fu=0&tu=2&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)** at room temperature (63.78 °F, 17.65 °C)
+- **[100;°H ≈ 100 °C](https://suchowan.github.io/a_converter/js/index.html?m=10090&d=0&fq=100.00000&frq=12&fe=0&fu=0&tu=1&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert)** (99.98 °C, the boiling point of water)
+
+Unlike the alignments above, one choice is made here on purpose: the base point of the scale (0;°H ≈ −74.36 °C) is chosen so that 100;°H falls on the boiling point of water, and it is the only deliberately chosen component of the Earth-local units.
+The size of the degree is not chosen: 1 °H = 10;<sup>+4</sup> harmonic Kelvin ≈ 1.2107 °C ≈ 2.1793 °F follows from the system.
+The other two points were not aimed at: given that base point and that size, they simply happen to hold. At room temperature the dozenal reading in °H and the decimal reading in °F show the same digits, but only there, since a degree H is about two degrees F.
+See *degree H* in the [glossary §12](doc/glossary.md#12-earth-local-units--constants).
 
 [^1]: A harmon is shorter than the terrestrial meridian unit by the factor 40/41. The density of ice at 0 ℃ is likewise lighter by nearly the same factor 40/41 (Fine Harmonic Ratio 41 : 40, ω₂ = 41/40). Hence meridian values in harmons are not more precise than SI.
 
