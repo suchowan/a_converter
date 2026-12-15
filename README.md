@@ -100,6 +100,14 @@ The size of the degree is not chosen: 1 °H = 10;<sup>+4</sup> harmonic Kelvin �
 The other two points were not aimed at: given that base point and that size, they simply happen to hold. At room temperature the dozenal reading in °H and the decimal reading in °F show the same digits, but only there, since a degree H is about two degrees F.
 See *degree H* in the [glossary §12](doc/glossary.md#12-earth-local-units--constants).
 
+<!-- SYNC: the water-mol cube is also described in Entrypoints.md §3, doc/glossary.md (±mol row) and doc/README.md §3.1, and drawn in doc/pic/WaterMolCube.png and doc/pic/Cube.png. Update together. -->
+
+### 5. A Picture of the Mole
+- **[1 universal mol of water ≈ a cube ½ harmon on a side, with 12⁸ molecules along each edge](doc/pic/WaterMolCube.png)**
+
+Counting and size meet in one cube: (12⁸)³ = 12²⁴ molecules, and (½ harmon)³ = ⅛ harmon³.
+Three independent coincidences lie behind this picture, none of them aimed at; see [Entrypoints §3](Entrypoints.md#3-for-readers-interested-in-chemistry--periodic-structure).
+
 [^1]: A harmon is shorter than the terrestrial meridian unit by the factor 40/41. The density of ice at 0 ℃ is likewise lighter by nearly the same factor 40/41 (Fine Harmonic Ratio 41 : 40, ω₂ = 41/40). Hence meridian values in harmons are not more precise than SI.
 
 [^2]: See also [Note on the use of "emerge" in this project](https://github.com/suchowan/a_converter/commit/892007bd55b0c8199cece660d84d14cfb9aea3a6).

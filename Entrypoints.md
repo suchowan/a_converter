@@ -66,12 +66,45 @@ Under this combined assumption, the universal mol can be defined exactly as
 in dozenal form.
 
 The agreement between the natural distribution of atomic masses and this dozenal
-structure is so precise that it appears statistically improbable as a mere coincidence.
+structure is close: judged as a p-value, an agreement this close would arise by chance only rarely.
+This measures how tight the agreement is; it does not claim a cause behind it.
+Like the other alignments of the system, it is used because it holds.
 
 **Relevant:**  
 - [doc/revised.pdf](doc/revised.pdf) → equations (15;) and (16;)  
 - [doc/published/parity1997.pdf](doc/published) → Table 6 ( [univunit‑e.pdf](doc/dozenal_com/univunit-e.pdf) )
 - [doc/atomic.pdf](doc/atomic.pdf)  → mean and typical atomic weights
+
+### **A picture of the mol: 1 universal mol of water**  
+
+<!-- SYNC: also in README.md (Cognitive and Practical Affinity §5), doc/glossary.md (±mol row) and doc/README.md §3.1, and drawn in doc/pic/WaterMolCube.png and doc/pic/Cube.png. Update together. -->
+
+<p align="center">
+  <a href="doc/pic/WaterMolCube.png"><img src="doc/pic/WaterMolCube.png" width="640"
+     title="1 universal mol of water: a cube half a harmon on a side, with 12^8 molecules along each edge"/></a>
+</p>
+
+Since 1 universal mol is 12²⁴ = (12⁸)³ entities, it can be pictured as a cube with 12⁸ entities along each edge.
+For water this cube has a convenient size:
+
+| Quantity | Value |
+|----------|-------|
+| molecules | 12²⁴ = (12⁸)³, i.e. 12⁸ along each edge |
+| mass | ≈ 18 looloh (2.38 kg): 12²⁴ molecules of ≈ 18 ter-atomic looloh each |
+| volume | ≈ 18 / 12² = ⅛ harmon³, i.e. a cube ½ harmon (≈ 13.4 cm) on a side |
+| spacing of the molecules | ≈ 3.1 Å ≈ ½ atomic harmon |
+
+The edge is 0.491 harmon for liquid water and 0.504 harmon for ice, so the half harmon lies between them.
+
+Three independent coincidences meet here, none of them aimed at:
+
+1. *u* ≈ 12⁻²⁴ looloh (the ter-atomic looloh), from *u*/*M* ≈ 12⁸ ([revised.pdf](doc/revised.pdf) Eq. (17;)) — atomic physics;
+2. the density of water ≈ 12² looloh/harmon³ ([README](README.md#3-geodetic-and-physical-alignment)) — a property of a terrestrial substance;
+3. the molecular weight of water, 18 = 12²/2³ — chemistry.
+
+In SI, 1 mol of water is a cube 2.62 cm on a side with about 8.44 × 10⁷ molecules along each edge, since *N*<sub>A</sub> is not a cube of a round number.
+The picture is an idealized model: molecules in liquid water do not form a lattice, and the spacing is an average.
+Its value lies less in daily use than in presenting a model of the mol: counting (a dozen extended by 2 × 12 steps) and filling space (3 × 8 steps, 8 being the exponent of *U*) are seen in one cube.
 
 ---
 

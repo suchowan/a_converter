@@ -70,6 +70,7 @@ __harmon [<sub>&#xB1;</sub>h]__ - 272.352206 mm, 10.7225278 inches (8 / 9 feet, 
 
 This is slightly shorter than 1/1000,0000; of the quadrant meridian length of the Earth(=279.136507 mm, difference 2.5%).
 
+<!-- SYNC: the water-mol cube is also described in ../README.md (Cognitive and Practical Affinity §5), ../Entrypoints.md §3 and glossary.md (±mol row), and drawn in pic/Cube.png and pic/WaterMolCube.png. Update together. -->
 Volume of a cube whose side is half harmon (i.e. cubic half harmon) is 2/3 U.S. liquid gallon.(difference 0.06%) 
 Water in this volume includes about 100;<sup>10;</sup> H<sub>2</sub>O molecules.(see section [3.3](https://github.com/suchowan/a_converter/blob/master/doc/README.md#33-mass))
 <div align='center'><img src='https://raw.githubusercontent.com/suchowan/a_converter/refs/heads/master/doc/pic/Cube.png'/></div>
