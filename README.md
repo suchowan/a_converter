@@ -13,11 +13,13 @@
 
 This repository presents the **Universal Unit System (UUS)** and its specific realization, the **Harmonic System**, along with **a_converter** — tools for exploring a unit framework where physical constants and astronomical cycles align with unusually low structural entropy.
 
-**At a glance** — familiar numbers in the Harmonic System (numbers ending in `;` are dozenal; upright: by design, *italic: by chance*; [more](#cognitive-and-practical-affinity)):
+**At a glance** — familiar numbers in the Harmonic System (numbers ending in `;` are dozenal; upright: by design, *italic: [by chance](#a-navigational-tool-for-the-cosmos)*):
 
 - **Time:** 1 hour = 60; tertias, just as 1 hour = 60 minutes
 - **Length:** *9 harmons ≈ 8 feet*
 - **Temperature:** 100;°H ≈ 100 °C; *0;°H ≈ −100 °F, 64;°H ≈ 64 °F (room temperature)*
+
+→ More: [Cognitive and Practical Affinity](#cognitive-and-practical-affinity)
 
 The Harmonic System is defined by **two independent choices**:
 
