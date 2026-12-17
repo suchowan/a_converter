@@ -13,11 +13,11 @@
 
 This repository presents the **Universal Unit System (UUS)** and its specific realization, the **Harmonic System**, along with **a_converter** — tools for exploring a unit framework where physical constants and astronomical cycles align with unusually low structural entropy.
 
-**At a glance** — familiar numbers in the Harmonic System (numbers ending in `;` are dozenal; [more](#cognitive-and-practical-affinity)):
+**At a glance** — familiar numbers in the Harmonic System (numbers ending in `;` are dozenal; upright: by design, *italic: by chance*; [more](#cognitive-and-practical-affinity)):
 
 - **Time:** 1 hour = 60; tertias, just as 1 hour = 60 minutes
-- **Length:** 9 harmons ≈ 8 feet
-- **Temperature:** 0;°H ≈ −100 °F, 64;°H ≈ 64 °F (room temperature), 100;°H ≈ 100 °C
+- **Length:** *9 harmons ≈ 8 feet*
+- **Temperature:** 100;°H ≈ 100 °C; *0;°H ≈ −100 °F, 64;°H ≈ 64 °F (room temperature)*
 
 The Harmonic System is defined by **two independent choices**:
 
@@ -73,12 +73,14 @@ One might expect a Base-12 shift to disrupt our sense of time. However, the Harm
 - **1 hour = 60; tertias** (Dozenal)
 
 In this system, 1 day is defined as $1000_{12}$ ([*one doz gross*](doc/pic/myriad.png)) tertias. Consequently, a single hour ($1/24$ day) corresponds exactly to **$60_{12}$** ($72_{10}$) tertias, allowing for a seamless transition in our visual and cognitive representation of time's divisions.
+This is by design: the tertia was chosen as the everyday unit of [calendar time](doc/glossary.md#13-calendar-time-units) for this reason ([revised.pdf](doc/revised.pdf) §2.2 *Everyday use*).
 
 ### 2. A Musical Bridge to the Human Scale
 The fundamental unit of length, the ***harmon*** (approx. 27.2 cm), bridges the gap between universal constants and human-scale intuition:
 - **[9 harmons ≈ 8 feet](https://suchowan.github.io/a_converter/js/api.html#9.0000E0*harmon/foot_TRAD)**
 
 This ratio (**9:8** - Harmonic Ratio, $\text{ω}_1 = 9/8$) corresponds to a **Major Second** in just intonation, echoing the "Harmonic" nature of the system. It also provides a direct link to the most widely used 12-based legacy unit, the international foot.
+This ratio was not aimed at: the harmon is fixed by physical constants, with no freedom left to adjust it.
 
 ### 3. Geodetic and Physical Alignment
 Just as the Metric system was originally built upon the Earth and water, the Harmonic System "discovers" these anchors at its natural nodes:
