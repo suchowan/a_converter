@@ -19,7 +19,7 @@ This repository presents the **Universal Unit System (UUS)** and its specific re
 - **Length:** *9 harmons ≈ 8 feet*
 - **Temperature:** 100;°H ≈ 100 °C; *0;°H ≈ −100 °F, 64;°H ≈ 64 °F (room temperature)*
 
-→ More: [Cognitive and Practical Affinity](#cognitive-and-practical-affinity)
+→ More: [Cognitive and Practical Affinity](#cognitive-and-practical-affinity), [Coincidences by Chance and the Fields They Serve](doc/Coincidences.md)
 
 The Harmonic System is defined by **two independent choices**:
 

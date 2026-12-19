@@ -10,6 +10,10 @@ Important documents:
 - revised.pdf — formal description of the system
 - Eight_Quartets.pdf — conceptual structure map
 - schema.json — additional structured metadata
+- Coincidences.md — chance coincidences that make a representative quantity of several fields
+  (chemistry, optics, thermodynamics, electromagnetism, meteorology) come out near 1 in Harmonic units,
+  with the criteria for counting one. Not exhaustive; aids to intuition, not a change of notation:
+  quantity symbols such as e, a_B and u keep their place. Values are computed in condensed.xlsx.
 - conv.rb — executable specification of the converter
 
 Design principle (in the companion repository suchowan/dimension_criterion):
