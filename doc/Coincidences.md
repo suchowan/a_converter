@@ -1,5 +1,7 @@
 # Coincidences by Chance and the Fields They Serve
 
+*Part of the [Universal Unit System / Harmonic System](../README.md).*
+
 <!-- SYNC: the values and categories here restate the "Coincidences" sheet of condensed.xlsx, which computes them from the Clock_by_Rydberg sheet. Update together. -->
 
 The README marks some correspondences of the Harmonic System as *by chance*: they were not aimed at, since the sizes of the units are fixed by physical constants and leave no freedom to adjust them.
@@ -48,3 +50,8 @@ A coincidence is counted only if it meets three conditions:
 The ratio *c* / tropical year ÷ *g*<sub>E</sub> = 0.9687358 agrees with the peak weighting 1/1.032277 = 0.9687320 of the effective Watt to 4 × 10<sup>−6</sup>, and both lie within 2 × 10<sup>−5</sup> of 31/32 = 0.96875.
 But 540 THz is a human rounding, so this is no agreement of nature with nature, and many pairs were compared before it was found.
 It fails the first condition and is kept here only as a curiosity.
+
+## See also
+
+- [Natural Time Scale](pic/NaturalTimeScale.png): another set of coincidences, along the time axis, from the Planck time to the age of the universe. It shares only the Bohr radius with this page, which is the structural row here; the other coincidences of the two are independent of each other.
+- [README](../README.md): an overview of the system, where *At a glance* marks what is by design and what is by chance.
