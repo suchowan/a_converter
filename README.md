@@ -159,7 +159,7 @@ While individual alignments might be viewed as coincidental, their collective co
 <!-- SYNC: the full account is in Entrypoints.md §2 (Calendar design, and what comes beyond it). Update together. -->
 
 Calendar makers accept good rational approximations without asking why they hold: no law of nature calls for the 97/400 of the Gregorian calendar.
-The design of the Harmonic System is work of the same kind.
+The design of the Harmonic System is work of the same kind, applied to the units of physics.
 Now and then such a design also delivers what it was not built for, as the saros and 12-tone equal temperament do, and the *by chance* cases of the Harmonic System are of that sort.
 
 → [Calendar design, and what comes beyond it](Entrypoints.md#calendar-design-and-what-comes-beyond-it)

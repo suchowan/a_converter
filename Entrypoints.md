@@ -59,7 +59,7 @@ The Gregorian calendar takes the year as 365 + 97/400 days. No law of nature cal
 A lunisolar calendar must tie three periods at once: the Yuanjia calendar of 5th-century China set 304 years = 3,760 months = 111,035 days, and the skill of its design shows in how small these integers are for the precision they reach.
 
 Continued fractions guarantee that any ratio has good rational approximations, so finding one for the quantity aimed at is no surprise in itself; what is judged is the precision reached with small integers.
-The design of the Harmonic System is work of this kind.
+The design of the Harmonic System is work of this kind, and nothing in it is unusual: it applies to the units of physics the method that calendar makers and tuners have used for centuries.
 Eq.α approximates the year in powers of 2 and 3, and the factor 35 in 35*G* was picked so that the gravitational scale falls into the narrow window left by the atomic constants, as a calendar maker picks the integers of a cycle.
 These are *by design*.
 
@@ -72,8 +72,8 @@ Now and then such a design delivers more than it was built for:
 
 Background, in Japanese: [equal temperament](https://suchowan.seesaa.net/article/201209article_4.html) and [eclipse periods](https://suchowan.seesaa.net/article/201209article_26.html) (blog posts, 2012).
 
-The *by chance* cases of the Harmonic System are of this sort: quantities nobody aimed at that come out simple as well.
-They differ in reach: they turn up in fields far from those that fixed the units, such as chemistry, optics, thermodynamics and meteorology.
+The *by chance* cases of the Harmonic System are of this sort too: quantities nobody aimed at that come out simple as well.
+The only difference is one of reach: they turn up in fields far from those that fixed the units, such as chemistry, optics, thermodynamics and meteorology.
 See [Coincidences by Chance and the Fields They Serve](doc/Coincidences.md).
 
 ---
