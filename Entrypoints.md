@@ -50,6 +50,32 @@ This approximation is the simplest numerical doorway into the system.
 - [doc/harmonic.pdf](doc/harmonic.pdf) → Orange column of the item “Time” (calendar symmetry)
 - [doc/pic/NaturalTimeScale.png](doc/pic/NaturalTimeScale.png) → Natural time scale from Planck time to the universe age
 
+### **Calendar design, and what comes beyond it**
+
+<!-- SYNC: summarized in README.md (Design Philosophy, A Lesson from Calendar Design). Update together. -->
+
+Calendar makers have always worked with periods that stand in no integer ratio, the year, the month and the day, and have accepted good rational approximations without asking why they hold.
+The Gregorian calendar takes the year as 365 + 97/400 days. No law of nature calls for 97/400, yet no one rejects the calendar for that.
+A lunisolar calendar must tie three periods at once: the Yuanjia calendar of 5th-century China set 304 years = 3,760 months = 111,035 days, and the skill of its design shows in how small these integers are for the precision they reach.
+
+Continued fractions guarantee that any ratio has good rational approximations, so finding one for the quantity aimed at is no surprise in itself; what is judged is the precision reached with small integers.
+The design of the Harmonic System is work of this kind.
+Eq.α approximates the year in powers of 2 and 3, and the factor 35 in 35*G* was picked so that the gravitational scale falls into the narrow window left by the atomic constants, as a calendar maker picks the integers of a cycle.
+These are *by design*.
+
+Now and then such a design delivers more than it was built for:
+
+| Design | Aimed at | Also holds, not aimed at |
+|--------|----------|--------------------------|
+| 12-tone equal temperament | the fifth 3:2, from the cycle of fifths closing after 12 steps (2<sup>7/12</sup> is 0.11 % flat) | the major third 5:4, within 0.8 % (2<sup>4/12</sup>) |
+| saros, 223 synodic months | the return of eclipses: 223 synodic months ≈ 38 half eclipse years (6,585.32 and 6,585.78 days) | ≈ 239 anomalistic months (within 0.22 days) and ≈ 18 anomalistic years (within 11 days), so that the distances of the Moon and the Sun nearly repeat and successive eclipses stay of one kind, total or annular; and 6,585⅓ days (within 17 minutes), so that three saroses return the eclipse to nearly the same longitude |
+
+Background, in Japanese: [equal temperament](https://suchowan.seesaa.net/article/201209article_4.html) and [eclipse periods](https://suchowan.seesaa.net/article/201209article_26.html) (blog posts, 2012).
+
+The *by chance* cases of the Harmonic System are of this sort: quantities nobody aimed at that come out simple as well.
+They differ in reach: they turn up in fields far from those that fixed the units, such as chemistry, optics, thermodynamics and meteorology.
+See [Coincidences by Chance and the Fields They Serve](doc/Coincidences.md).
+
 ---
 
 ## 3. For readers interested in **chemistry / periodic structure**  

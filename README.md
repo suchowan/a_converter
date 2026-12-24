@@ -154,6 +154,16 @@ While individual alignments might be viewed as coincidental, their collective co
 
 *"Like a navigator using the Big Dipper to find the North, we do not ignore a pattern simply because it might be a 'coincidence.' The Harmonic System is a navigational tool for the cosmos—a specific orientation that makes the hidden structure of physical constants as clear as stars aligned in a constellation."*[^2]
 
+### A Lesson from Calendar Design
+
+<!-- SYNC: the full account is in Entrypoints.md §2 (Calendar design, and what comes beyond it). Update together. -->
+
+Calendar makers accept good rational approximations without asking why they hold: no law of nature calls for the 97/400 of the Gregorian calendar.
+The design of the Harmonic System is work of the same kind.
+Now and then such a design also delivers what it was not built for, as the saros and 12-tone equal temperament do, and the *by chance* cases of the Harmonic System are of that sort.
+
+→ [Calendar design, and what comes beyond it](Entrypoints.md#calendar-design-and-what-comes-beyond-it)
+
 ### Constraint-Based Design
 
 The Harmonic System's design principles constrain the implementation space toward near-uniqueness.  
