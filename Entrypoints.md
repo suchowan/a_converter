@@ -62,6 +62,7 @@ Continued fractions guarantee that any ratio has good rational approximations, s
 The design of the Harmonic System is work of this kind, and nothing in it is unusual: it applies to the units of physics the method that calendar makers and tuners have used for centuries.
 Eq.α approximates the year in powers of 2 and 3, and the factor 35 in 35*G* was picked so that the gravitational scale falls into the narrow window left by the atomic constants, as a calendar maker picks the integers of a cycle.
 These are *by design*.
+That both can be met at once is not: the gravitic gram, fixed by 35*G* alone, and the gram of the GCD variant, whose time unit comes from the [nodus](doc/glossary.md#13-calendar-time-units) of Eq.α, differ by only 7.3 × 10<sup>−5</sup> ([converter](https://suchowan.github.io/a_converter/js/index.html?m=103f0&d=3&fu=0&fq=1.0000000&fe=-7&fr=12&fp=0&fl=0&tu=7&tr=10&tp=0&tl=0&fm=off&tm=off&c=Convert)).
 
 Now and then such a design delivers more than it was built for:
 
