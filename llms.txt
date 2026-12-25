@@ -14,6 +14,8 @@ Important documents:
   (chemistry, optics, thermodynamics, electromagnetism, meteorology) come out near 1 in Harmonic units,
   with the criteria for counting one. Not exhaustive; aids to intuition, not a change of notation:
   quantity symbols such as e, a_B and u keep their place. Values are computed in condensed.xlsx.
+- Venn_Overlap.md — how narrow the overlap of the three circles (atomic constants, gravitation, calendar) is,
+  and which of them could be adjusted. The odds are rough guides, not to be multiplied into one probability.
 - conv.rb — executable specification of the converter
 
 Design principle (in the companion repository suchowan/dimension_criterion):
