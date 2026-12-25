@@ -46,7 +46,7 @@ The odds below are rough guides. They assume that, without any reason for agreem
 | 4 | rounding the factor to 1,0017; costs only 2.9 × 10<sup>−7</sup> | nothing | 2.9 × 10<sup>−7</sup> / (½ × 1/20755) ≈ 1.2 % |
 
 - **Step 1** is the one that stands out. The rotation of the Earth and the atomic constants have no physical connection, yet they meet within 1/720 of a dozenal digit. This is where [revised.pdf](revised.pdf) §3.1 puts its exclamation mark.
-- **Step 2** is not remarkable, because *n* was picked to make it hold. Up to *n* = 35 the two series offer 70 candidates, and 35*G* is the only one that falls into the window.
+- **Step 2** is not remarkable, because *n* was picked to make it hold. Up to *n* = 35 the two series offer 70 candidates, and 35*G* is the only one that falls into the window. The next ones are 5031*G* and 4π × 401 *G*, and both are in effect 35*G* again, two dozenal digits up (12<sup>2</sup> × 35 = 5040), so among small integers there was no second choice.
 - **Step 3** is measured against the width of the window, since *n* was chosen to land inside it but not where.
 - **Step 4** is measured against half a unit in the last digit of the factor.
 
