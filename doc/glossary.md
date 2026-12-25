@@ -25,8 +25,9 @@ SI equivalents are taken from `harmonic.pdf`.
 - **Harmonic System** — The most important implementation of the Universal Unit System (UUS):  
   the layer designed so that key physical and astronomical constants approximate multiples/submultiples of integer powers of twelve.
 - **Coexistence with SI** — UUS is designed to coexist with SI, not replace
-  it; SI conversion factors are stable since the 2019 SI redefinition and
-  unaffected by CODATA adjustments.
+  it. Since the 2019 SI redefinition, the SI conversion factors of the Harmonic System
+  have been stable: CODATA adjustments affect them only through the Rydberg constant and,
+  for electromagnetic units, the fine-structure constant, so far by less than one part in 10⁹.
 - **Quartet structure** — the system organizes units into universal,
   Earth local, and alias quartets ([*Eight Quartets diagram*](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf)). See also [Three‑Dimensional Arrangement of the Quartets](https://suchowan.seesaa.net/article/202601article_23_1.html).
 - **Why the symbols look unfamiliar** — for two reasons, both of them deliberate.  

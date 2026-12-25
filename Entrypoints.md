@@ -31,7 +31,7 @@ Because (*1) and (*2) do not interfere dimensionally, the coincidence becomes st
 
 **Relevant:**  
 - [doc/revised.pdf](doc/revised.pdf) → p.23, equation (15;)  
-- [doc/publishedparity1997.pdf](doc/published) → dimensional analysis background
+- [doc/published/parity1997.pdf](doc/published) → dimensional analysis background
 - [doc/harmonic.pdf](doc/harmonic.pdf) → “Dozenal” column (dozenalized physical constants)
 
 ---
@@ -145,7 +145,7 @@ These operators make the dimensional structure explicit and reduce reliance on c
 See [operator table](doc/pic/Em-eq.png) (older notation: Ωn corresponds to the current ♮Ω).
 
 **Relevant:**  
-- [doc/publishedparity1997.pdf](doc/published) → operator formulation  
+- [doc/published/parity1997.pdf](doc/published) → operator formulation  
 - [doc/revised.pdf](doc/revised.pdf)→ structural summary
 
 ---
