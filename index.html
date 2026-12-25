@@ -9,7 +9,7 @@
   <meta property="og:title" content="Universal Unit System (UUS) / Harmonic System">
   <meta property="og:url" content="http://dozenal.com/">
   <meta property="article:published_time" content="2026-06-25T00:00:00+09:00">
-  <meta property="article:modified_time" content="2026-12-25T22:00:00+09:00">
+  <meta property="article:modified_time" content="2026-12-25T23:40:00+09:00">
   <link rel="canonical" href="http://dozenal.com/">
 
   <!-- JSON-LD structured data -->
@@ -137,6 +137,10 @@
       border: 1px solid #ccc;
       height: auto;
     }
+    .list-cell {
+        width: 60%;
+        padding-left: 0;
+    }
     .figure-cell {
         width: 40%;
     }
@@ -153,8 +157,9 @@
         margin: 0 auto;
         max-width: 80%;
       }
-      .figure-cell {
-        width: 100% ;
+      .list-cell, .figure-cell {
+        width: 100%;
+        padding: 0;
       }
     }
 </style>
@@ -205,87 +210,87 @@
   </div>
 
   <div class="section">
-    <h2>Main Documents</h2>
+    <h2>FAQ</h2>
     <ul>
-      <li><a href="doc/revised.pdf">revised.pdf — Formal description of UUS / Harmonic System</a></li>
-      <li><a href="doc/Eight_Quartets.pdf">Eight Quartets — Conceptual map (interactive PDF)</a></li>
-      <li><a href="https://github.com/suchowan/a_converter/blob/master/doc/glossary.md">glossary.md — Glossary & structural index</a>
-        <details>
-          <summary style="cursor:pointer; font-size:0.95rem;">Glossary Overview</summary>
-          <div id="glossary-tree" style="font-size:0.95rem; line-height:1.8;"></div>
-          <script>
-          fetch('doc/glossary.json')
-            .then(r => r.json())
-            .then(data => {
-              const groups = [
-                { label: 'Base & Geometrical',       from: 1, to: 3  },
-                { label: 'Derived & Constants',      from: 4, to: 7  },
-                { label: 'Structure & Scaling',      from: 8, to: 11 },
-                { label: 'Earth Local & Extensions', from: 12, to: 15 }
-              ];
-              const tree = document.getElementById('glossary-tree');
-              groups.forEach(g => {
-                const details = document.createElement('details');
-                const summary = document.createElement('summary');
-                summary.style.cursor = 'pointer';
-                summary.style.fontWeight = 'bold';
-                summary.textContent = g.label;
-                details.appendChild(summary);
-                const ul = document.createElement('ul');
-                ul.style.marginTop = '0.3rem';
-                data.hasDefinedTerm
-                  .filter(t => {
-                    const n = parseInt(t.termCode.replace('§',''));
-                    return n >= g.from && n <= g.to;
-                  })
-                  .forEach(term => {
-                    const li = document.createElement('li');
-                    const a = document.createElement('a');
-                    a.href = term.url;
-                    a.textContent = term.termCode + ' ' + term.name;
-                    li.appendChild(a);
-                    const small = document.createElement('small');
-                    small.textContent = ' — ' + term.description;
-                    small.style.color = '#888';
-                    li.appendChild(small);
-                    ul.appendChild(li);
-                  });
-                details.appendChild(ul);
-                tree.appendChild(details);
-              });
-            })
-            .catch(err => {
-              document.getElementById('glossary-tree').textContent = 
-                'Glossary data unavailable — see glossary.md directly.';
-            });
-          </script>
-        </details>
-      </li>
+      <li><strong>Q: Where should I start reading?</strong><br>
+        A: Find the entry that matches your interests in
+        <a href="https://github.com/suchowan/a_converter/blob/master/Entrypoints.md">Entrypoints.md</a>
+        — metrology, physics, astronomy and calendars, chemistry, representation, or the overall structure.</li>
+      <li><strong>Q: What is the Harmonic System?</strong><br>
+        A: The most important implementation of the Universal Unit System (UUS): a layer designed so that key physical and astronomical constants approximate multiples or submultiples of integer powers of twelve.</li>
+      <li><strong>Q: How does it relate to SI?</strong><br>
+        A: UUS is designed to coexist with SI, not replace it. Since the 2019 SI redefinition, the SI conversion factors of the Harmonic System have been stable: CODATA adjustments affect them only through the Rydberg constant and, for electromagnetic units, the fine-structure constant, so far by less than one part in 10⁹.</li>
     </ul>
   </div>
 
   <table style="width:100%; border-collapse:collapse;">
     <tr>
-      <td style="vertical-align:top; width:60%;">
+      <td class="list-cell" style="vertical-align:top;">
         <!-- Left：Link List -->
         <div class="section">
-          <h2>FAQ</h2>
+          <h2>Main Documents</h2>
           <ul>
-            <li><strong>Q: Where should I start reading?</strong><br>
-              A: Find the entry that matches your interests in
-              <a href="https://github.com/suchowan/a_converter/blob/master/Entrypoints.md">Entrypoints.md</a>
-              — metrology, physics, astronomy and calendars, chemistry, representation, or the overall structure.</li>
-            <li><strong>Q: What is the Harmonic System?</strong><br>
-              A: The most important implementation of the Universal Unit System (UUS): a layer designed so that key physical and astronomical constants approximate multiples or submultiples of integer powers of twelve.</li>
-            <li><strong>Q: How does it relate to SI?</strong><br>
-              A: UUS is designed to coexist with SI, not replace it. Since the 2019 SI redefinition, the SI conversion factors of the Harmonic System have been stable: CODATA adjustments affect them only through the Rydberg constant and, for electromagnetic units, the fine-structure constant, so far by less than one part in 10⁹.</li>
+            <li><a href="doc/revised.pdf">revised.pdf — Formal description of UUS / Harmonic System</a></li>
+            <li><a href="doc/Eight_Quartets.pdf">Eight Quartets — Conceptual map (interactive PDF)</a></li>
+            <li><a href="https://github.com/suchowan/a_converter/blob/master/doc/glossary.md">glossary.md — Glossary & structural index</a>
+              <details>
+                <summary style="cursor:pointer; font-size:0.95rem;">Glossary Overview</summary>
+                <div id="glossary-tree" style="font-size:0.95rem; line-height:1.8;"></div>
+                <script>
+                fetch('doc/glossary.json')
+                  .then(r => r.json())
+                  .then(data => {
+                    const groups = [
+                      { label: 'Base & Geometrical',       from: 1, to: 3  },
+                      { label: 'Derived & Constants',      from: 4, to: 7  },
+                      { label: 'Structure & Scaling',      from: 8, to: 11 },
+                      { label: 'Earth Local & Extensions', from: 12, to: 15 }
+                    ];
+                    const tree = document.getElementById('glossary-tree');
+                    groups.forEach(g => {
+                      const details = document.createElement('details');
+                      const summary = document.createElement('summary');
+                      summary.style.cursor = 'pointer';
+                      summary.style.fontWeight = 'bold';
+                      summary.textContent = g.label;
+                      details.appendChild(summary);
+                      const ul = document.createElement('ul');
+                      ul.style.marginTop = '0.3rem';
+                      data.hasDefinedTerm
+                        .filter(t => {
+                          const n = parseInt(t.termCode.replace('§',''));
+                          return n >= g.from && n <= g.to;
+                        })
+                        .forEach(term => {
+                          const li = document.createElement('li');
+                          const a = document.createElement('a');
+                          a.href = term.url;
+                          a.textContent = term.termCode + ' ' + term.name;
+                          li.appendChild(a);
+                          const small = document.createElement('small');
+                          small.textContent = ' — ' + term.description;
+                          small.style.color = '#888';
+                          li.appendChild(small);
+                          ul.appendChild(li);
+                        });
+                      details.appendChild(ul);
+                      tree.appendChild(details);
+                    });
+                  })
+                  .catch(err => {
+                    document.getElementById('glossary-tree').textContent = 
+                      'Glossary data unavailable — see glossary.md directly.';
+                  });
+                </script>
+              </details>
+            </li>
             <li><a href="https://github.com/suchowan/a_converter/blob/master/doc/Discussion_on_the_UUS_and_the_Harmonic_System.md">
               Discussion and FAQ on the UUS and Harmonic System
-            </a></li>
-           <li><a href="https://github.com/suchowan/a_converter/commit/892007bd55b0c8199cece660d84d14cfb9aea3a6">
+              </a></li>
+            <li><a href="https://github.com/suchowan/a_converter/commit/892007bd55b0c8199cece660d84d14cfb9aea3a6">
               Note on the use of "emerge" in this project</a> —
               <a href="https://github.com/suchowan/a_converter/blob/master/README.md#design-philosophy">Constellation Model</a></li>
-           </ul>
+          </ul>
         </div>
 
         <div class="section">
