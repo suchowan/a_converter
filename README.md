@@ -12,6 +12,7 @@
 ## What is this?
 
 This repository presents the **Universal Unit System (UUS)** and its specific realization, the **Harmonic System**, along with **a_converter** — tools for exploring a unit framework where physical constants and astronomical cycles align with unusually low structural entropy.
+In other words, a few choices made by design fix the sizes of all the units and leave nothing to adjust afterwards, and many further agreements come with them *by chance*.
 
 **At a glance** — familiar numbers in the Harmonic System (numbers ending in `;` are dozenal; upright: by design, *italic: [by chance](#a-navigational-tool-for-the-cosmos)*):
 
@@ -42,6 +43,21 @@ users internalize the principles, while many details become derivable from them.
 
 ## New to this project? Start here
 
+**Try it, or find your own field:**
+
+- **[Online converter](https://suchowan.github.io/a_converter/js/index.html)** — Try it first to explore how the system behaves in practice (runs in your browser; also on [hosi.org](http://hosi.org/cgi-bin/conv.cgi?m=01080)).
+- **[Entrypoints.md](Entrypoints.md)** — Tailored entry points 
+  for different backgrounds and interests
+
+**For an intuitive overview:**
+
+- **[Overview: The Harmonic System — A Unified Framework for Units](doc/pic/Eight_Quartets_Overview_AI_edited.png)** — High-level diagram (click to view)
+- **[Natural Time Scale diagram](doc/pic/NaturalTimeScale.png)** — Visual summary of the time structure
+- **[The Overlap That Creates the Harmonic System](https://suchowan.seesaa.net/article/202602article_6_1.html)** — Explanation of the [Venn Diagram](doc/pic/VennUGE.png) (revised.pdf §E) from [blog posts](https://suchowan.seesaa.net/search?keyword=%3EJapanese%3C); see also [How Narrow Is the Overlap?](doc/Venn_Overlap.md)
+- **[Discussion on the UUS and Harmonic System](doc/Discussion_on_the_UUS_and_the_Harmonic_System.md)** — Conceptual overview and historical background
+
+**For the full description:**
+
 The main reference document of this project is **revised.pdf**, which summarizes
 the current structure, design principles, and notation of the Universal Unit System
 and the Harmonic System.
@@ -49,19 +65,6 @@ and the Harmonic System.
 - **[Main document: revised.pdf](doc/revised.pdf)** — Comprehensive and up-to-date description of the system
 - **[Conceptual map: Eight_Quartets.pdf](https://raw.githubusercontent.com/suchowan/a_converter/master/doc/Eight_Quartets.pdf)** — Interactive map with active links to [doc/glossary.md](doc/glossary.md) (unfamiliar symbols? see [why they look unfamiliar](doc/glossary.md#how-to-read-this-glossary))
 - **[Design principle: When Should a Quantity Have Its Own Dimension?](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md)** — The criterion behind the system's dimensions and named constants, stated without presupposing the system ([Table 1](https://github.com/suchowan/dimension_criterion/blob/main/manuscript_en.md#66-where-the-factors-sit) gives the overview)
-
-For an intuitive overview, see:
-
-- **[Overview: The Harmonic System — A Unified Framework for Units](doc/pic/Eight_Quartets_Overview_AI_edited.png)** — High-level diagram (click to view)
-- **[Natural Time Scale diagram](doc/pic/NaturalTimeScale.png)** — Visual summary of the time structure
-- **[Discussion on the UUS and Harmonic System](doc/Discussion_on_the_UUS_and_the_Harmonic_System.md)** — Conceptual overview and historical background
-- **[The Overlap That Creates the Harmonic System](https://suchowan.seesaa.net/article/202602article_6_1.html)** — Explanation of the [Venn Diagram](doc/pic/VennUGE.png) (revised.pdf §E) from [blog posts](https://suchowan.seesaa.net/search?keyword=%3EJapanese%3C); see also [How Narrow Is the Overlap?](doc/Venn_Overlap.md)
-
-**For domain-specific introductions:**
-
-- **[Entrypoints.md](Entrypoints.md)** — Tailored entry points 
-  for different backgrounds and interests
-- **[Online converter](https://suchowan.github.io/a_converter/js/index.html)** — Try it first to explore how the system behaves in practice (runs in your browser; also on [hosi.org](http://hosi.org/cgi-bin/conv.cgi?m=01080)).
 
 ---
 
