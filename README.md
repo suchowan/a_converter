@@ -51,6 +51,7 @@ users internalize the principles, while many details become derivable from them.
 
 **For an intuitive overview:**
 
+- **[Slides: Design and Chance](https://suchowan.github.io/a_converter/doc/Design_and_Chance_en.pdf)** — What is by design, what is *by chance*, and how narrow the overlap is, in 14 slides (also in [Japanese](https://suchowan.github.io/a_converter/doc/Design_and_Chance_ja.pdf))
 - **[Overview: The Harmonic System — A Unified Framework for Units](doc/pic/Eight_Quartets_Overview_AI_edited.png)** — High-level diagram (click to view)
 - **[Natural Time Scale diagram](doc/pic/NaturalTimeScale.png)** — Visual summary of the time structure
 - **[The Overlap That Creates the Harmonic System](https://suchowan.seesaa.net/article/202602article_6_1.html)** — Explanation of the [Venn Diagram](doc/pic/VennUGE.png) (revised.pdf §E) from [blog posts](https://suchowan.seesaa.net/search?keyword=%3EJapanese%3C); see also [How Narrow Is the Overlap?](doc/Venn_Overlap.md)

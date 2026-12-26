@@ -16,6 +16,8 @@ Important documents:
   quantity symbols such as e, a_B and u keep their place. Values are computed in condensed.xlsx.
 - Venn_Overlap.md — how narrow the overlap of the three circles (atomic constants, gravitation, calendar) is,
   and which of them could be adjusted. The odds are rough guides, not to be multiplied into one probability.
+- Design_and_Chance_en.pdf — 14 slides summarizing Venn_Overlap.md, Coincidences.md and the calendar-design
+  section of Entrypoints.md; Design_and_Chance_ja.pdf is the Japanese version.
 - conv.rb — executable specification of the converter
 
 Design principle (in the companion repository suchowan/dimension_criterion):

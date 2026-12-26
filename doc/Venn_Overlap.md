@@ -69,5 +69,6 @@ Nor was 12 brought in for this system. The year holds 12.37 lunar months, and so
 
 ## See also
 
+- [Design and Chance](https://suchowan.github.io/a_converter/doc/Design_and_Chance_en.pdf): this page and its background in 14 slides (also in [Japanese](https://suchowan.github.io/a_converter/doc/Design_and_Chance_ja.pdf)).
 - [Coincidences by Chance and the Fields They Serve](Coincidences.md): agreements in other fields that nobody aimed at.
 - [Natural Time Scale](pic/NaturalTimeScale.png): the calendar and the atomic constants on one time axis.
