@@ -89,13 +89,14 @@ This ratio (**9:8** - Harmonic Ratio, $\text{ω}_1 = 9/8$) corresponds to a **Ma
 This ratio was not aimed at: the harmon is fixed by physical constants, with no freedom left to adjust it.
 
 ### 3. Geodetic and Physical Alignment
-Just as the Metric system was originally built upon the Earth and water, the Harmonic System "discovers" these anchors at its natural nodes:
+The metric system was built upon the Earth's meridian and water. The Harmonic System aimed at neither, and yet both come out near powers of 12, *by chance*:
 - **Earth’s meridian quarter≈ $12^7$ ($1000,0000_{12}$)** harmons. [^1]
 - **Density of water and ice ≈ $12^2$ ($100_{12}$)** [looloh/harmon³](doc/pic/Cube.png).  
   (because $12^{-2}$ looloh ≈ [0.92 gram](https://suchowan.github.io/a_converter/js/index.html?m=10080&d=3&fq=1.0000000&frq=12&fe=-2&fu=0&tu=1&fp=0&tp=0&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert) and $12^{-4}$ harmon³ ≈ [0.97 cm³](https://suchowan.github.io/a_converter/js/index.html?m=10080&d=5&fq=1.0000000&frq=12&fe=-4&fu=0&tu=1&fp=0&tp=-2&fm=off&tm=off&fr=12&tr=10&fl=0&tl=0&c=Convert), placing 100₁₂ between the densities of water and ice)
 
-These alignments suggest that the Earth occupies a "harmonic" position within the Base-12 scaling of the cosmos, making the system highly practical for terrestrial life.
-This practicality is not the result of externally imposed conventions. Once an origin (Eq.α) and a base (Eq.Ω) are chosen, the unit scales, naming, and structural relationships arise naturally from within the system, and its cognitive and practical affinity emerges[^2] as a consequence of this internal coherence.
+Seen from the human scale, the Earth is conveniently placed: its meridian quarter divided by the seventh power of the base, and a little over a day divided by the fifth, give units of a handy size, whether the base is ten (the meter and the second) or twelve (the harmon and the nic).
+This makes the system practical for terrestrial life, although nothing in it was adjusted for that purpose.
+Once an origin (Eq.α) and a base (Eq.Ω) are chosen, the unit scales, naming, and structural relationships emerge[^2] from within the system; that the scales also suit the Earth and water is *by chance*.
 
 ### 4. Familiar Temperatures
 The temperature scale *degree H* (°H) can be pictured with three reference points:
