@@ -58,6 +58,8 @@ The exact definitions would have differed, but units of nearly these sizes were 
 - **Length.** The metric system started from the Earth's meridian. With base twelve, 12⁻⁷ of the meridian quarter is a length 2.5 % longer than the harmon.
 - **Mass.** A cube of water on that length, divided by 12², is about 15 % heavier than the looloh; a cube of ice, about 5 %.
 
+For everyday use these are close: 2.5 % of a harmon is 7 mm, and 5 % of a looloh is 7 g. The old French foot was 6.6 % longer than the English one, and both were called a foot.
+
 The time unit agrees closely because the Harmonic System was matched to the calendar by design. Before that step, the Rydberg constant alone gives a time unit within 0.1 % of it, and that is *by chance*. So are the agreements in length and mass.
 
 What is by chance on one route could have been the design on another. The exact size would then have been settled in some other way: by the meridian, as the meter first was, or by a simple ratio to a unit already in use. Exactly 8/9 foot, for instance, is only 0.5 % shorter than the harmon.

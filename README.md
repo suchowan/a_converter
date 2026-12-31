@@ -48,6 +48,7 @@ users internalize the principles, while many details become derivable from them.
 - **[Online converter](https://suchowan.github.io/a_converter/js/index.html)** — Try it first to explore how the system behaves in practice (runs in your browser; also on [hosi.org](http://hosi.org/cgi-bin/conv.cgi?m=01080)).
 - **[Entrypoints.md](Entrypoints.md)** — Tailored entry points 
   for different backgrounds and interests
+- **[FAQ](doc/FAQ.md)** — Short answers to common questions, such as why base twelve and whether such units suit everyday use
 
 **For an intuitive overview:**
 
