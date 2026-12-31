@@ -10,6 +10,8 @@ Important documents:
 - revised.pdf — formal description of the system
 - Eight_Quartets.pdf — conceptual structure map
 - schema.json — additional structured metadata
+- FAQ.md — common questions about units built from physical constants: everyday convenience, why base twelve, dependence on CODATA,
+  scaling to human size, and the choice of defining constants.
 - Coincidences.md — chance coincidences that make a representative quantity of several fields
   (chemistry, optics, thermodynamics, electromagnetism, meteorology) come out near 1 in Harmonic units,
   with the criteria for counting one. Not exhaustive; aids to intuition, not a change of notation:
