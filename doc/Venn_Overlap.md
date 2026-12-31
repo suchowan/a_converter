@@ -71,4 +71,5 @@ Nor was 12 brought in for this system. The year holds 12.37 lunar months, and so
 
 - [Design and Chance](https://suchowan.github.io/a_converter/doc/Design_and_Chance_en.pdf): this page and its background in 14 slides (also in [Japanese](https://suchowan.github.io/a_converter/doc/Design_and_Chance_ja.pdf)).
 - [Coincidences by Chance and the Fields They Serve](Coincidences.md): agreements in other fields that nobody aimed at.
+- [The Narrow Window for the Emergence of 128 as a Denominator](https://suchowan.seesaa.net/article/202612article_30_1.html): the red calendar circle can arise independently of the other two only while 31/128 is a convergent of the year's fraction of a day, a span of about a millennium that includes the present.
 - [Natural Time Scale](pic/NaturalTimeScale.png): the calendar and the atomic constants on one time axis.
