@@ -46,7 +46,7 @@ In general there is no reason to expect it. In the Harmonic System it happens:
 - *9 harmons ≈ 8 feet*
 - 100;°H ≈ 100 °C, and *0;°H ≈ −100 °F*
 
-Two choices here were made for everyday use: the tertia as the everyday unit of calendar time, and the base point of °H, set by the boiling point of water. The harmon and the size of the degree follow from the physical constants and the calendar, and were not fitted to feet or to familiar degrees.
+The tertia was hardly a choice: counting the day, one full rotation relative to the Sun, in twelves leads to 12⁻³ day, and what was left to decide was to give it the name "tertia". The base point of °H was chosen, by the boiling point of water. The harmon and the size of the degree follow from the physical constants and the calendar, and were not fitted to feet or to familiar degrees.
 
 See [Cognitive and Practical Affinity](../README.md#cognitive-and-practical-affinity) for more such cases, and [Coincidences by Chance and the Fields They Serve](Coincidences.md) for their counterparts in the sciences.
 
