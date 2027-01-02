@@ -22,7 +22,16 @@ Numbers ending in `;` are dozenal. Where it matters, upright text marks what is 
 - [Why base twelve?](#why-base-twelve)
 - [Do the units change when the CODATA values are revised?](#do-the-units-change-when-the-codata-values-are-revised)
 - [How do the constants lead to units of human size?](#how-do-the-constants-lead-to-units-of-human-size)
+- [Why is the scaling factor the eighth power of twelve, not the twelfth?](#why-is-the-scaling-factor-the-eighth-power-of-twelve-not-the-twelfth)
 - [Would other constants have led to a different system?](#would-other-constants-have-led-to-a-different-system)
+
+**On the names of numbers**
+
+- [Why is there "unino" but no "union"?](#why-is-there-unino-but-no-union)
+- [Why "ter-" and not "tri-"?](#why-ter--and-not-tri-)
+- [Doesn't "myriad" mean 10,000?](#doesnt-myriad-mean-10000)
+- [Why both "doz" and "dozen"?](#why-both-doz-and-dozen)
+- [How do the number names relate to Systematic Dozenal Nomenclature (SDN)?](#how-do-the-number-names-relate-to-systematic-dozenal-nomenclature-sdn)
 
 ---
 
@@ -54,7 +63,7 @@ See [Cognitive and Practical Affinity](../README.md#cognitive-and-practical-affi
 
 The exact definitions would have differed, but units of nearly these sizes were within reach.
 
-- **Time.** The calendar is enough. The year and the half-day have a greatest common divisor, the nodus of 1/128 day, and 12⁻³ nodus is the nic. Chapter 2 of [revised.pdf](revised.pdf) builds the calendar units without any physical constant.
+- **Time.** The calendar is enough. The year and the half-day have a greatest common divisor, the nodus of 1/128 day. 12⁻³ nodus is the ternon, whose solar realization, the "solar ternon", is very nearly one nic. Chapter 2 of [revised.pdf](revised.pdf) builds the calendar units without any physical constant.
 - **Length.** The metric system started from the Earth's meridian. With base twelve, 12⁻⁷ of the meridian quarter is a length 2.5 % longer than the harmon.
 - **Mass.** A cube of water on that length, divided by 12², is about 15 % heavier than the looloh; a cube of ice, about 5 %.
 
@@ -89,6 +98,31 @@ By steps of 12⁸, not of 12. The speed of light is exactly 12⁸ harmons per ni
 
 See also a [2014 blog post](https://suchowan.seesaa.net/article/201410article_11_1.html) on why TGM is not based on fundamental constants, which answers this and two related objections.
 
+<!-- SYNC: the values are from Coincidences.md. Update together. -->
+
+## Why is the scaling factor the eighth power of twelve, not the twelfth?
+
+Because a step of that size is found in nature, whatever units are used. The rest energy of a nucleon is about 12⁸ times a typical chemical energy: with the unified atomic mass unit *u* for the one, and for the other the natural mass *M* formed from the quantum of action, the speed of light and the Rydberg constant,
+
+*u*/*M* = 1.0004 × 12⁸.
+
+This is a ratio of physical constants, so no choice of units enters into it. See Eq. (17;) of [revised.pdf](revised.pdf) §F and the blog post [The Scaling Factor U (= 12^8)](https://suchowan.seesaa.net/article/202605article_29_1.html).
+
+Once the units are placed at human size, other constants turn out to keep the same step:
+
+| Quantity | Value | Power of 12 |
+|---|---|---|
+| elementary charge | 1.025 di-atomic Coulomb | 12⁻¹⁶ |
+| energy of a photon at 540 THz | 1.032 di-atomic Joule | 12⁻¹⁶ |
+| unified atomic mass unit | 1.001 ter-atomic looloh | 12⁻²⁴ |
+| half the Planck length | 1.014 tetra-atomic harmon | 12⁻³² |
+
+With steps of 12¹², only the atomic mass unit would fall on a step. The prefixes follow the steps of 12⁸: atomic is 12⁻⁸, di-atomic 12⁻¹⁶, and so on. See [Scaling & Hierarchy](glossary.md#9-scaling--hierarchy).
+
+The names of large numbers fit the same step. They are built on classical roots that English has not already taken, and these run out at "oct-"; steps of 12¹² would need more of them.
+
+Not every constant falls on a step. The Bohr radius is 1.0025 × 12⁻⁹ harmon, one power of 12 below the atomic step, and can be read as about one "atomic uninoh", where ["unino"](#why-is-there-unino-but-no-union) stands for 12⁻¹. See also [Social Aliases](glossary.md#14-social-aliases). The ångström, 0.1 nanometer, fills the same kind of gap in the metric system.
+
 ## Would other constants have led to a different system?
 
 Not by much. With the speed of light and the quantum of action fixed, one more constant sets the size of the units. *Several candidates give nearly the same length*:
@@ -102,3 +136,44 @@ Not by much. With the speed of light and the quantum of action fixed, one more c
 
 The Rydberg constant and the Bohr radius are related through the fine-structure constant, so they do not count as independent.
 For gravitation, the factor 35 in 35 *G* brings the difference down to 0.007 %, but that factor was picked to fit; see [How Narrow Is the Overlap?](Venn_Overlap.md).
+
+## Why is there "unino" but no "union"?
+
+Names of powers of 12 come in pairs, ending in -on for the large ones and in -no for the small ones: 12⁸ is one unillion and 12⁻⁸ one unillino. By that pattern, the partner of "unino" (12⁻¹) would be "uni-on" (12). It is left out for two reasons:
+
+- It is not needed. The positive powers below 12⁸ are read with words that already exist (dozen, gross and myriad), so that even first-time readers can infer the meaning from context. A new word such as "uni-on" would lose that advantage.
+- It would be confusing. "Uni-on" and "uni-no" look alike, stand only two powers of 12 apart, and would often appear in the same context. Unillion and unillino are sixteen powers apart, so a mix-up is easy to notice.
+
+Because the two sides of the scale are read so differently, everyday quantities may fall on either side of 1, and the units themselves can be of everyday size.
+
+See [revised.pdf](revised.pdf) §A.2 and the blog post [Design Principles and Unique Implementation](https://suchowan.seesaa.net/article/202605article_11_1.html).
+
+## Why "ter-" and not "tri-"?
+
+Because the rule behind the other roots gives no answer for three. The rule is to take, of the Latin and the Greek root, the one that English number names have not used. English took the Latin ones for billion, quadrillion, quintillion, sextillion and septillion, so the Greek ones are free: dillion, tetrallion, pentallion, hexallion and heptallion. For three, however, Latin and Greek share the same root, "tri-", and English has used it. With "tri-", 12²⁴ would be read as "trillion", which already means 10¹².
+
+"Ter-" was at hand in the system itself. The "tertia" is short for the tertiary dozenal division of the day (see [Calendar Time Units](glossary.md#13-calendar-time-units)), and "tertiary" is a word that English readers already know. So 12²⁴, the number of entities in one [universal mol](glossary.md#7-supplementary-constants), is read as one terllion, and 12⁻³ as one terno.
+
+## Doesn't "myriad" mean 10,000?
+
+In Greek it did, but in today's English "myriad" usually means "countless" and is hardly ever used for the number 10⁴. There is little risk, then, that a reader takes 12⁴ for 10⁴.
+
+What has to be avoided is the vague sense. This is why the leading "one" should not be omitted when a number is read: "one myriad" is a definite number, 12⁴, while "a myriad" may be just a great many. See [revised.pdf](revised.pdf) §A.2.
+
+## Why both "doz" and "dozen"?
+
+Both mean twelve, but they mark different digits. Within a group of four digits, "doz" is used for the first digit and "dozen" for the third: 2345; is read as "two doz three gross four dozen five". A listener can tell at once which of the two is meant.
+
+"Doz" is always followed by "gross", or by a single digit and "gross", so even first-time readers can guess what it stands for. "Zen", the other possible short form, would be harder to guess.
+
+## How do the number names relate to Systematic Dozenal Nomenclature (SDN)?
+
+They have different jobs. The [duodecimal myriad system](myriad.pdf) is a naming scheme for pure numbers. [SDN](https://dozenal.org/article-volan-systematic-dozenal-nomenclature.html) also supplies prefixes for units, and the units of the Harmonic System can take them.
+
+| | SDN | duodecimal myriad system |
+|---|---|---|
+| Large powers | every power of 12 is named by its exponent: unqua, biqua, triqua, … | every eighth power gets a new name: unillion, dillion, terllion, …; those below 12⁸ are read with dozen, gross and myriad |
+| Small powers | uncia, bicia, tricia, … | unino, dino, terno, …, then unillino, dillino, … |
+| Use | pure numbers and prefixes for units | pure numbers only; the units have prefixes of their own, such as atomic and cosmic |
+
+When SDN prefixes are put on Harmonic units, only powers divisible by 4, and −1, −2 and −3, should be used; dozen, gross and doz gross stand in for the powers 1, 2 and 3. See [Number counting](README.md#5-number-counting).
