@@ -24,6 +24,7 @@ Numbers ending in `;` are dozenal. Where it matters, upright text marks what is 
 - [How do the constants lead to units of human size?](#how-do-the-constants-lead-to-units-of-human-size)
 - [Why is the scaling factor the eighth power of twelve, not the twelfth?](#why-is-the-scaling-factor-the-eighth-power-of-twelve-not-the-twelfth)
 - [Would other constants have led to a different system?](#would-other-constants-have-led-to-a-different-system)
+- [Why is the acceleration of gravity not set to 1?](#why-is-the-acceleration-of-gravity-not-set-to-1)
 
 **On the names of numbers**
 
@@ -136,6 +137,19 @@ Not by much. With the speed of light and the quantum of action fixed, one more c
 
 The Rydberg constant and the Bohr radius are related through the fine-structure constant, so they do not count as independent.
 For gravitation, the factor 35 in 35 *G* brings the difference down to 0.007 %, but that factor was picked to fit; see [How Narrow Is the Overlap?](Venn_Overlap.md).
+
+## Why is the acceleration of gravity not set to 1?
+
+Because it belongs to the Earth, not to nature in general. Systems such as TGM set it to 1 so that weight and mass can be handled with the same numbers. The Harmonic System gets the same convenience from a separate constant, the gee: the weight of 5 loolohs is simply 5 looloh gee. On another planet, only the gee changes.
+
+The gee needs a number only when a force is wanted in harmonic Newtons, and that can wait until the last step. Its value is close to E;/2 harmon/nic², where E is the digit eleven, so the conversion can be done in the head:
+
+- **Roughly:** shift by one digit, then halve. The result is about 9 % too large.
+- **More closely:** shift by one digit, subtract the original number, then halve. The result is within 0.2 %.
+
+For 5 looloh gee, 50; − 5; = 47;, and half of that is 23;6 harmonic Newtons.
+
+See [Case Study: "looloh gee"](Deep_Structure_Form_and_Emptiness.md#52-case-study-looloh-gee) and, for the value, Table 5 of [revised.pdf](revised.pdf).
 
 ## Why is there "unino" but no "union"?
 
