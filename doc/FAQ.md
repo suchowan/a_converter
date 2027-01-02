@@ -153,10 +153,13 @@ See [Case Study: "looloh gee"](Deep_Structure_Form_and_Emptiness.md#52-case-stud
 
 ## Why is there "unino" but no "union"?
 
-Names of powers of 12 come in pairs, ending in -on for the large ones and in -no for the small ones: 12⁸ is one unillion and 12⁻⁸ one unillino. By that pattern, the partner of "unino" (12⁻¹) would be "uni-on" (12). It is left out for two reasons:
+Names of powers of 12 come in pairs, ending in -on for the large ones and in -no for the small ones: 12⁸ is one unillion and 12⁻⁸ one unillino. The model is the pair "neutron" and "neutrino", where the diminutive -ino marks the small one; the -on is also that of "million".
 
-- It is not needed. The positive powers below 12⁸ are read with words that already exist (dozen, gross and myriad), so that even first-time readers can infer the meaning from context. A new word such as "uni-on" would lose that advantage.
-- It would be confusing. "Uni-on" and "uni-no" look alike, stand only two powers of 12 apart, and would often appear in the same context. Unillion and unillino are sixteen powers apart, so a mix-up is easy to notice.
+Yet the pair seems to fail at the very first step. The partner of "unino" (12⁻¹) would be "uni-on" (12), and "union" is an ordinary English word with another meaning.
+
+It does no harm, because 12 already has a name. The positive powers below 12⁸ keep the existing words dozen, gross and myriad, so that even first-time readers can infer the meaning from context. "Uni-on" is simply never needed.
+
+That is just as well. "Uni-on" and "uni-no" look alike, stand only two powers of 12 apart, and would often appear in the same context. Unillion and unillino are sixteen powers apart, so a mix-up is easy to notice.
 
 Because the two sides of the scale are read so differently, everyday quantities may fall on either side of 1, and the units themselves can be of everyday size.
 
